@@ -23,10 +23,11 @@ Now I work on loop engineering: the constraints, verification and adversarial QA
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Uber runs 5,000 agent skills. Here is what to copy if you have ten.](https://medium.com/@syedrehann/uber-runs-5-000-agent-skills-here-is-what-to-copy-if-you-have-ten-195465f61a3e) - Nov 26, 2026
-- [Flutter Native Interop: Calling Android and iOS Code Without MethodChannel](https://medium.com/@syedrehann/flutter-native-interop-calling-android-and-ios-code-without-methodchannel-76bf03972cd7) - Nov 25, 2026
-- [SOLID Principles in Flutter: A Beginner's Guide (With Coffee & Chaos)](https://medium.com/@syedrehann/solid-principles-in-flutter-a-beginners-guide-with-coffee-chaos-06af4b73bb0b) - Oct 18, 2025
-- [Implementing Clipboard Image Pasting in Flutter: A Cross-Platform Demo with PasteSnap](https://medium.com/@syedrehann/implementing-clipboard-image-pasting-in-flutter-a-cross-platform-demo-with-pastesnap-aa1b1e77604d) - Mar 9, 2025
+- [Uber runs 5,000 agent skills. Here is what to copy if you have ten.](https://medium.com/@syedrehann/uber-runs-5-000-agent-skills-here-is-what-to-copy-if-you-have-ten-195465f61a3e?source=rss-2d5259db1ce4------2) - Nov 26, 2026
+- [Flutter Native Interop: Calling Android and iOS Code Without MethodChannel](https://medium.com/@syedrehann/flutter-native-interop-calling-android-and-ios-code-without-methodchannel-76bf03972cd7?source=rss-2d5259db1ce4------2) - Nov 25, 2026
+- [SOLID Principles in Flutter: A Beginner’s Guide &lpar;With Coffee &amp; Chaos&rpar; ☕](https://medium.com/@syedrehann/solid-principles-in-flutter-a-beginners-guide-with-coffee-chaos-06af4b73bb0b?source=rss-2d5259db1ce4------2) - Oct 18, 2025
+- [Implementing Clipboard Image Pasting in Flutter: A Cross-Platform Demo with PasteSnap](https://medium.com/@syedrehann/implementing-clipboard-image-pasting-in-flutter-a-cross-platform-demo-with-pastesnap-aa1b1e77604d?source=rss-2d5259db1ce4------2) - Mar 9, 2025
+
 <!-- BLOG-POST-LIST:END -->
 
 More on [Medium](https://medium.com/@syedrehann).
